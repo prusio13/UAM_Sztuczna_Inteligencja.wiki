@@ -6,6 +6,7 @@ Grupa Sztuczna Inteligencja:
 - Bartosz Kuligowski
 - Dominik Kaczor
 - Patryk Prusiewicz
+- Rafał Maszkowski
 
 Repozytorium:
 
@@ -16,6 +17,8 @@ Terminarz:
 21.03 Środowisko agenta i reprezentacja wiedzy
 
 25.04 Planowanie ruchu
+
+9.05 Prezentacja podprojektów indywidualnych - Rafał Maszkowski
 
 16.05 Prezentacja podprojektów indywidualnych - Andrzej Kokosza
 
